@@ -1,0 +1,80 @@
+# ===== OS / Editor =====
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.swp
+*.log
+
+# ===== Dart / Flutter =====
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+
+# ===== FVM =====
+.fvm/
+# ※ただし FVMの設定ファイルは追跡したいので例外を追加
+!.fvm/fvm_config.json
+
+# Flutterが生成するファイル
+.flutter-plugins
+.flutter-plugins-dependencies
+lib/generated_plugin_registrant.dart
+
+# ===== Android =====
+android/.gradle/
+android/local.properties
+android/**/key.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ===== iOS / macOS (CocoaPods / Xcode) =====
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/DerivedData/
+
+macos/Pods/
+macos/.symlinks/
+macos/Flutter/ephemeral/
+macos/Runner/GeneratedPluginRegistrant.*
+macos/DerivedData/
+
+# ===== Web =====
+web/build/
+
+# ===== Windows / Linux =====
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# ===== Secrets (必要に応じて) =====
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+# Local signing and credentials
+ios/Flutter/Signing.local.xcconfig
+*.mobileprovision
+*.p8
+*.key
+*.pfx
+*.provisionprofile
+
+# Local databases and exports
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.sql
+*.dump
+.claude/
+.public-git/
+*.bundle
